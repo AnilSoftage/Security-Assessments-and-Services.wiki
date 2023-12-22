@@ -1,0 +1,2 @@
+Welcome to the Security-Assessments-and-Services wiki!
+**> * Remember that cybersecurity is an ongoing process, and regular assessments and collaborations with external experts can contribute significantly to maintaining a robust security posture for your GitHub repositories.**
